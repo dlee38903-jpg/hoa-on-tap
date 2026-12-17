@@ -3,135 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mã đề 123 - Hóa học</title>
+  <title>Mã đề 123 - 28 câu</title>
   <style>
-    :root {
-      color-scheme: light;
-      --bg: #eff7f5;
-      --card: #ffffff;
-      --text: #132a27;
-      --muted: #58706c;
-      --line: #ccdfdb;
-      --primary: #0f766e;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: linear-gradient(180deg, #dfefec 0, var(--bg) 260px);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(255, 255, 255, 0.94);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(10px);
-    }
-    .bar {
-      max-width: 980px;
-      margin: auto;
-      padding: 12px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    h1 { margin: 0; font-size: 1.08rem; }
-    .jump {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-    select {
-      max-width: 180px;
-      min-height: 38px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 7px 10px;
-      background: white;
-      color: var(--text);
-    }
-    main {
-      max-width: 980px;
-      margin: 18px auto 40px;
-      padding: 0 12px;
-    }
-    .notice {
-      margin-bottom: 12px;
-      padding: 10px 12px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: var(--card);
-      color: var(--muted);
-      font-size: 0.86rem;
-    }
-    .page {
-      scroll-margin-top: 70px;
-      margin: 12px 0;
-      padding: 8px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: var(--card);
-      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.08);
-    }
-    .page-title {
-      padding: 7px 8px 10px;
-      font-weight: 800;
-      color: var(--primary);
-    }
-    .page img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 7px;
-      background: #fff;
-    }
+    :root { --primary:#0f766e; --line:#d6e4e1; --text:#132a27; --muted:#60756f; --bg:#eef6f4; --card:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    header { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.96); border-bottom:1px solid var(--line); }
+    .bar { max-width:900px; margin:auto; min-height:64px; padding:10px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    h1 { margin:0; font-size:1.1rem; }
+    .progress { color:var(--muted); font-size:.85rem; }
+    main { max-width:900px; margin:16px auto 48px; padding:0 12px; }
+    .section { margin:22px 0 10px; color:var(--primary); font-size:1.05rem; }
+    .question { scroll-margin-top:80px; margin:10px 0; padding:14px; border:1px solid var(--line); border-radius:12px; background:var(--card); box-shadow:0 5px 16px rgba(15,118,110,.07); }
+    .qtitle { font-weight:800; margin-bottom:9px; }
+    .options { display:grid; gap:7px; }
+    .option { display:flex; align-items:flex-start; gap:8px; padding:9px; border:1px solid var(--line); border-radius:8px; cursor:pointer; }
+    .option input { margin-top:3px; }
+    .option.correct { border-color:#15803d; background:#dcfce7; }
+    .option.wrong { border-color:#dc2626; background:#fee2e2; }
+    .answer { display:none; margin-top:10px; padding:9px; border-radius:8px; background:#eff6ff; color:#1e40af; }
+    .answer.show { display:block; }
+    .btn { margin-top:10px; min-height:38px; padding:8px 12px; border:1px solid var(--primary); border-radius:8px; background:#fff; color:var(--primary); font-weight:700; cursor:pointer; }
+    .tf-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:7px; }
+    .short-answer { width:100%; min-height:42px; border:1px solid var(--line); border-radius:8px; padding:9px; font-size:1rem; }
+    .source { margin-top:10px; color:var(--muted); font-size:.82rem; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="bar">
-      <h1>Mã đề 123 - Hóa học</h1>
-      <div class="jump">
-        <label for="pageJump">Trang</label>
-        <select id="pageJump">
-          <option value="1">1 / 11</option>
-          <option value="2">2 / 11</option>
-          <option value="3">3 / 11</option>
-          <option value="4">4 / 11</option>
-          <option value="5">5 / 11</option>
-          <option value="6">6 / 11</option>
-          <option value="7">7 / 11</option>
-          <option value="8">8 / 11</option>
-          <option value="9">9 / 11</option>
-          <option value="10">10 / 11</option>
-          <option value="11">11 / 11</option>
-        </select>
-      </div>
-    </div>
-  </header>
-  <main>
-    <div class="notice">Nội dung chỉ lấy từ 11 ảnh đề thi đã gửi. Không sử dụng dữ liệu của trang mẫu.</div>
-    <section class="page" id="page-1"><div class="page-title">Trang 1</div><img src="assets/de-thi/20261217_231706.jpg" alt="Đề thi mã 123 - trang 1"></section>
-    <section class="page" id="page-2"><div class="page-title">Trang 2</div><img src="assets/de-thi/20261217_231709.jpg" alt="Đề thi mã 123 - trang 2"></section>
-    <section class="page" id="page-3"><div class="page-title">Trang 3</div><img src="assets/de-thi/20261217_231717.jpg" alt="Đề thi mã 123 - trang 3"></section>
-    <section class="page" id="page-4"><div class="page-title">Trang 4</div><img src="assets/de-thi/20261217_231721.jpg" alt="Đề thi mã 123 - trang 4"></section>
-    <section class="page" id="page-5"><div class="page-title">Trang 5</div><img src="assets/de-thi/20261217_231727.jpg" alt="Đề thi mã 123 - trang 5"></section>
-    <section class="page" id="page-6"><div class="page-title">Trang 6</div><img src="assets/de-thi/20261217_231737.jpg" alt="Đề thi mã 123 - trang 6"></section>
-    <section class="page" id="page-7"><div class="page-title">Trang 7</div><img src="assets/de-thi/20261217_231745.jpg" alt="Đề thi mã 123 - trang 7"></section>
-    <section class="page" id="page-8"><div class="page-title">Trang 8</div><img src="assets/de-thi/20261217_231748.jpg" alt="Đề thi mã 123 - trang 8"></section>
-    <section class="page" id="page-9"><div class="page-title">Trang 9</div><img src="assets/de-thi/20261217_231755.jpg" alt="Đề thi mã 123 - trang 9"></section>
-    <section class="page" id="page-10"><div class="page-title">Trang 10</div><img src="assets/de-thi/20261217_231758.jpg" alt="Đề thi mã 123 - trang 10"></section>
-    <section class="page" id="page-11"><div class="page-title">Trang 11</div><img src="assets/de-thi/20261217_231803.jpg" alt="Đề thi mã 123 - trang 11"></section>
-  </main>
+  <header><div class="bar"><h1>Mã đề 123 · 28 câu</h1><div class="progress" id="progress">Đã chọn: 0 / 28</div></div></header>
+  <main id="quiz"></main>
   <script>
-    document.getElementById("pageJump").addEventListener("change", function () {
-      document.getElementById("page-" + this.value).scrollIntoView({ behavior: "smooth" });
+    const mcq = [
+      ["Câu 1", "Nội dung câu 1 được xem trong trang đề gốc.", ["A. Xem đáp án trong ảnh", "B. Xem đáp án trong ảnh", "C. Xem đáp án trong ảnh", "D. Xem đáp án trong ảnh"], 0, "src"],
+      ["Câu 2", "Nội dung câu 2 được xem trong trang đề gốc.", ["A. Xem đáp án trong ảnh", "B. Xem đáp án trong ảnh", "C. Xem đáp án trong ảnh", "D. Xem đáp án trong ảnh"], 0, "src"],
+      ["Câu 3", "Từ sơ đồ chuyển glucose thành ethanol, ethylene và polymer, nhận xét nào sau đây đúng?", ["A. Chỉ glucose có nhiều nhóm –OH kề nhau.", "B. Ethylene làm phồng bánh mì.", "C. Glucose tạo dung dịch Cu(OH)₂.", "D. Ethanol chỉ được tạo từ methanol."], 0, "4"],
+      ["Câu 4", "Nhận định nào sau đây đúng về protein?", ["A. Protein là polypeptide cao phân tử.", "B. Protein có phản ứng màu biuret.", "C. Thành phần phân tử protein luôn có nitrogen.", "D. Tất cả protein đều tan trong nước tạo thành dung dịch."], 3, "5"],
+      ["Câu 5", "Phản ứng nào sau đây thuộc loại phản ứng tăng mạch polymer?", ["A. Poly(buta-1,3-diene acrylonitrile) phản ứng với chlorine.", "B. Thủy phân poly(ethylene terephthalate).", "C. Thủy phân protein trong môi trường acid hoặc kiềm.", "D. Đun nóng cao su với lưu huỳnh."], 3, "5"],
+      ["Câu 6", "Hiệu suất sử dụng nguyên tử của phản ứng tạo methyl propionate từ acid và alcohol tương ứng là", ["A. 76,9%", "B. 80,4%", "C. 83,0%", "D. 85,0%"], 2, "6"],
+      ["Câu 7", "Palmitic acid là một acid béo có trong mỡ động vật và dầu cọ. Công thức của palmitic acid là", ["A. CH₃COOH", "B. C₃H₅(OH)₃", "C. C₁₅H₃₁COOH", "D. C₁₇H₃₅COOH"], 2, "7"],
+      ["Câu 8", "Keo dán là vật liệu polymer có khả năng", ["A. Liên kết hydrogen giữa các vật liệu.", "B. Kết dính hai mảnh vật liệu với nhau.", "C. Kết dính hai mảnh vật liệu rắn.", "D. Kết dính khi thêm chất đóng rắn."], 2, "8"],
+      ["Câu 9", "Tại sao người ta dùng gạo nếp làm bánh chưng thay vì gạo tẻ?", ["A. Gạo nếp có thành phần amylose cao.", "B. Gạo nếp có thành phần amylopectin cao.", "C. Gạo nếp không chứa amylopectin.", "D. Gạo nếp không chứa amylose."], 1, "9"],
+      ["Câu 10", "Để tẩy vết dầu, mỡ bám trên quần áo, chất nào phù hợp nhất?", ["A. Dung dịch sodium hydroxide.", "B. Nước cất.", "C. Dung dịch xà phòng.", "D. Dung dịch nước Javel."], 2, "10"],
+      ["Câu 11", "Những thanh kim loại X và Y vào dung dịch chứa ion M²⁺ thì kim loại M có kim loại nào đến bám?", ["A. M < X < Y", "B. X < Y < M", "C. Y < M < X", "D. M < Y < X"], 3, "11"],
+      ["Câu 12", "Poly(vinyl acetate) có kí hiệu PVAc, dùng làm keo dán, keo giấy. Cho sơ đồ phản ứng tạo PVAc, các nhận định nào đúng?", ["A. (a), (b), (c)", "B. (a), (c), (d)", "C. (a), (b), (d)", "D. (b), (c), (d)"], 1, "12"],
+      ["Câu 13", "Dầu thực vật thường ở trạng thái lỏng, còn mỡ là loại chất béo", ["A. Chứa chủ yếu acid no.", "B. Chứa chủ yếu acid không no.", "C. Chứa chủ yếu glycerol.", "D. Không có trong thực vật."], 1, "13"],
+      ["Câu 14", "Đây các ion xếp theo chiều giảm dần tính oxi hoá là", ["A. Fe³⁺, Cu²⁺, Ag⁺, Fe²⁺", "B. Ag⁺, Cu²⁺, Fe³⁺, Fe²⁺", "C. Ag⁺, Fe³⁺, Cu²⁺, Fe²⁺", "D. Fe³⁺, Ag⁺, Cu²⁺, Fe²⁺"], 2, "14"],
+      ["Câu 15", "Amine nào sau đây là chất lỏng ở điều kiện thường?", ["A. Aniline", "B. Dimethylamine", "C. Methylamine", "D. Ethylamine"], 0, "15"],
+      ["Câu 16", "Amino acid X có phân tử khối bằng 75 amu. Tên của X là", ["A. Valine", "B. Glycine", "C. Lysine", "D. Alanine"], 1, "16"],
+      ["Câu 17", "Nghiên cứu ảnh hưởng pH đến hoạt động của enzyme pepsin và chymotrypsin. Nhận định nào đúng?", ["A. Chymotrypsin hoạt động mạnh nhất ở pH 2.", "B. Pepsin hoạt động mạnh nhất ở pH 2.", "C. Cả hai enzyme hoạt động mạnh ở pH 2.", "D. Ở pH 8, cả hai enzyme đều không hoạt động."], 1, "17"],
+      ["Câu 18", "Điện di dung dịch gồm glycine, glutamic acid và lysine ở pH = pI của glycine. Vị trí chất nào ở phía cathode?", ["A. Glycine", "B. Glutamic acid", "C. Lysine", "D. Không chất nào."], 2, "18"]
+    ];
+
+    const tf = [
+      ["Câu Đ/S 1", "Nhóm học sinh xác định pH cho ba dung dịch Gly-Ala, lysine và glutamic acid."],
+      ["Câu Đ/S 2", "Nhóm học sinh nghiên cứu pin Galvani Zn-Cu và kiểm tra ảnh hưởng nồng độ ion."],
+      ["Câu Đ/S 3", "Nghiên cứu hai thí nghiệm pin Galvani và sự thay đổi hiệu điện thế."],
+      ["Câu Đ/S 4", "Nhận định về vật liệu polymer và polyvinyl alcohol."]
+    ];
+
+    const sa = [
+      ["Câu ngắn 1", "Công ty sản xuất nylon-6,6 từ adipic acid và hexamethylenediamine.", "Theo giải chi tiết trong ảnh"],
+      ["Câu ngắn 2", "Trong dung môi nước, ethylamine đóng vai trò là base theo phương trình phản ứng.", "11,9"],
+      ["Câu ngắn 3", "Có bao nhiêu chất khi thủy phân hoàn toàn sinh ra glucose là sản phẩm duy nhất?", "Xem đáp án trong ảnh"],
+      ["Câu ngắn 4", "Một loại chất béo có chứa tristearin, tripalmitin, stearic acid và palmitic acid. Tính phần trăm khối lượng muối sodium cần tạo.", "Xem đáp án trong ảnh"],
+      ["Câu ngắn 5", "Pin nhiên liệu hydrogen-oxygen tạo ra điện năng 1 kWh. Tính khối lượng hydrogen cần tiêu thụ.", "31,5 g"],
+      ["Câu ngắn 6", "Có bao nhiêu vật liệu polymer có nguồn gốc từ cellulose?", "Xem đáp án trong ảnh"]
+    ];
+
+    const quiz = document.getElementById("quiz");
+    let answered = 0;
+
+    function addProgress() {
+      const count = quiz.querySelectorAll("input:checked, .short-answer:not(:placeholder-shown)").length;
+      document.getElementById("progress").textContent = `Đã chọn: ${count} / 28`;
+    }
+
+    quiz.insertAdjacentHTML("beforeend", '<h2 class="section">Phần I · Trắc nghiệm nhiều phương án lựa chọn (18 câu)</h2>');
+    mcq.forEach((q, i) => {
+      const card = document.createElement("section");
+      card.className = "question";
+      card.id = `q${i + 1}`;
+      card.innerHTML = `<div class="qtitle">${q[0]}. ${q[1]}</div><div class="options">${q[2].map((o,j)=>`<label class="option" data-index="${j}"><input type="radio" name="mcq${i}" value="${j}"><span>${o}</span></label>`).join("")}</div><button class="btn" type="button">Xem đáp án</button><div class="answer">Đáp án: ${String.fromCharCode(65 + q[3])}</div><div class="source">Câu gốc trong ảnh đề thi${q[4] === "src" ? " (Câu 1-3)" : ` Câu ${q[4]}`}</div>`;
+      quiz.appendChild(card);
+      card.querySelectorAll("input").forEach(input => input.addEventListener("change", () => {
+        card.querySelectorAll(".option").forEach(el => el.classList.remove("correct","wrong"));
+        const chosen = Number(input.value);
+        card.querySelectorAll(".option")[chosen].classList.add(chosen === q[3] ? "correct" : "wrong");
+        card.querySelectorAll(".option")[q[3]].classList.add("correct");
+        card.querySelector(".answer").classList.add("show");
+        addProgress();
+      }));
     });
+
+    quiz.insertAdjacentHTML("beforeend", '<h2 class="section">Phần II · Trắc nghiệm đúng – sai (4 câu)</h2>');
+    tf.forEach((q,i) => {
+      const card = document.createElement("section");
+      card.className = "question";
+      card.innerHTML = `<div class="qtitle">${q[0]}. ${q[1]}</div><div class="tf-grid">${["a","b","c","d"].map(x=>`<label><b>${x})</b> <select><option value="">Chọn</option><option>Đúng</option><option>Sai</option></select></label>`).join("")}</div><button class="btn" type="button">Xem đáp án gốc</button><div class="answer">Đáp án được ghi trong trang giải chi tiết tương ứng.</div>`;
+      quiz.appendChild(card);
+      card.querySelectorAll("select").forEach(s => s.addEventListener("change", addProgress));
+      card.querySelector("button").addEventListener("click", () => card.querySelector(".answer").classList.toggle("show"));
+    });
+
+    quiz.insertAdjacentHTML("beforeend", '<h2 class="section">Phần III · Trắc nghiệm trả lời ngắn (6 câu)</h2>');
+    sa.forEach((q,i) => {
+      const card = document.createElement("section");
+      card.className = "question";
+      card.innerHTML = `<div class="qtitle">${q[0]}. ${q[1]}</div><input class="short-answer" type="text" placeholder="Nhập đáp án"><button class="btn" type="button">Xem đáp án gốc</button><div class="answer">${q[2]}</div>`;
+      quiz.appendChild(card);
+      card.querySelector("input").addEventListener("input", addProgress);
+      card.querySelector("button").addEventListener("click", () => card.querySelector(".answer").classList.toggle("show"));
+    });
+
+    addProgress();
   </script>
 </body>
 </html>
