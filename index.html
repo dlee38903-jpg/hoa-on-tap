@@ -182,6 +182,34 @@
 
     h1 { font-size: 1.14rem; color: var(--primary); margin-bottom: 4px; text-align: center; text-transform: uppercase; line-height: 1.35; letter-spacing: 0.3px; }
     .subtitle { text-align: center; color: var(--muted); font-size: 0.83rem; margin-bottom: 12px; font-weight: 500; }
+    .source-pages {
+      margin: 0 0 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      overflow: hidden;
+    }
+    .source-pages summary {
+      cursor: pointer;
+      padding: 11px 12px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .source-pages-grid {
+      display: grid;
+      gap: 10px;
+      padding: 10px;
+      max-height: 70vh;
+      overflow-y: auto;
+    }
+    .source-pages-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
     .controls { display: flex; flex-direction: column; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border); }
     .filter-group, .search-row { display: grid; grid-template-columns: 1fr; gap: 8px; }
     @media (min-width: 640px) {
@@ -480,8 +508,25 @@
         </div>
       </div>
 
-      <h1>ĐỀ CƯƠNG ÔN TẬP HỌC KỲ I • HÓA HỌC 12</h1>
-      <div class="subtitle">Trường THPT Dương Văn Thì • 112 câu chuẩn Bộ GD&amp;ĐT (72 TN · 16 Đúng/Sai · 24 Trả lời ngắn · Kèm hình vẽ SVG &amp; giải chi tiết)</div>
+      <h1>ĐỀ THI HÓA HỌC • Mã đề 123</h1>
+      <div class="subtitle">Nội dung đề thi được lấy trực tiếp từ 11 trang ảnh đã gửi • Cùng bộ công cụ làm bài, chấm điểm và lưu tiến độ</div>
+
+      <details class="source-pages" open>
+        <summary>📄 Xem nội dung đề thi gốc (11 trang)</summary>
+        <div class="source-pages-grid">
+          <img src="assets/de-thi/20261217_231706.jpg" alt="Trang đề thi 1">
+          <img src="assets/de-thi/20261217_231709.jpg" alt="Trang đề thi 2">
+          <img src="assets/de-thi/20261217_231717.jpg" alt="Trang đề thi 3">
+          <img src="assets/de-thi/20261217_231721.jpg" alt="Trang đề thi 4">
+          <img src="assets/de-thi/20261217_231727.jpg" alt="Trang đề thi 5">
+          <img src="assets/de-thi/20261217_231737.jpg" alt="Trang đề thi 6">
+          <img src="assets/de-thi/20261217_231745.jpg" alt="Trang đề thi 7">
+          <img src="assets/de-thi/20261217_231748.jpg" alt="Trang đề thi 8">
+          <img src="assets/de-thi/20261217_231755.jpg" alt="Trang đề thi 9">
+          <img src="assets/de-thi/20261217_231758.jpg" alt="Trang đề thi 10">
+          <img src="assets/de-thi/20261217_231803.jpg" alt="Trang đề thi 11">
+        </div>
+      </details>
 
       <div class="controls">
         <div class="filter-group">
